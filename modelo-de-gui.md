@@ -1,0 +1,1 @@
+Consultar el modelo de la Interfaz gráfica de usuario [Aquí](https://scribehow.com/shared/Creating_and_publishing_a_website_with_Ghost__tj965425ReSqX84PtRMJzg)
