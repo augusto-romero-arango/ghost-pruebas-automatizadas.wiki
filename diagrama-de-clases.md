@@ -1,1 +1,2 @@
-![diagramaClasesGhost](https://github.com/augusto-romero-arango/ghost-pruebas-automatizadas/assets/142316821/23eaf976-d389-4476-8e64-d7775c7e3a80)
+
+![Diagrma de clases Ghost](https://github.com/augusto-romero-arango/ghost-pruebas-automatizadas/assets/142316821/a744973d-86b6-480b-87dd-155a7899732f)
